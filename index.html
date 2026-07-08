@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam OTP V2 + Xanimu — FAISDOBLENG</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <div class="container" id="app">
+        <div class="header">
+            <i class="fas fa-bolt"></i>
+            <h1>Spam<span>OTP</span> <span style="font-size:14px;color:#6f8aa8;font-weight:400;">v2</span></h1>
+            <div class="badge">
+                <i class="fas fa-circle"></i> Online
+            </div>
+        </div>
+
+        <div class="tab-nav">
+            <button class="tab-btn active" data-tab="spam"><i class="fas fa-bomb"></i> Spam OTP</button>
+            <button class="tab-btn" data-tab="xanimu"><i class="fas fa-film"></i> Xanimu</button>
+        </div>
+
+        <div class="tab-content active" id="tab-spam">
+            <div class="input-group">
+                <label><i class="fas fa-phone-alt"></i> Nomor Target</label>
+                <input type="text" id="phoneInput" placeholder="628xxxxxxxxxx" value="628123456789">
+            </div>
+            <button class="btn-primary" id="attackBtn">
+                <i class="fas fa-skull-crossbones"></i> LUNCH SPAM OTP
+            </button>
+        </div>
+
+        <div class="tab-content" id="tab-xanimu">
+            <div class="input-group">
+                <label><i class="fas fa-cog"></i> Action</label>
+                <select id="xanimuAction">
+                    <option value="home">🏠 Home</option>
+                    <option value="search">🔍 Search</option>
+                    <option value="detail">📄 Detail by URL</option>
+                    <option value="categories">📂 Categories</option>
+                    <option value="tags">🏷️ Tags</option>
+                    <option value="category">📂 Posts by Category ID</option>
+                    <option value="tag">🏷️ Posts by Tag ID</option>
+                    <option value="trailer">🎬 Trailer by Post ID</option>
+                    <option value="embed">📄 Embed by Post ID</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label><i class="fas fa-search"></i> Query / ID / URL</label>
+                <input type="text" id="xanimuQuery" placeholder="Kata kunci / ID / URL...">
+            </div>
+            <div style="display:flex;gap:10px;">
+                <div class="input-group" style="flex:1;">
+                    <label><i class="fas fa-list-ol"></i> Per Page</label>
+                    <input type="number" id="xanimuPerPage" value="10" min="1" max="50">
+                </div>
+                <div class="input-group" style="flex:1;">
+                    <label><i class="fas fa-page"></i> Page</label>
+                    <input type="number" id="xanimuPage" value="1" min="1">
+                </div>
+            </div>
+            <button class="btn-primary" id="xanimuBtn">
+                <i class="fas fa-play"></i> EXECUTE XANIMU
+            </button>
+        </div>
+
+        <div class="stats" id="statsBox">
+            <div class="stat-card">
+                <i class="fas fa-bullseye"></i>
+                <div class="number" id="totalStat">0</div>
+                <div class="label">Total</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-check-circle" style="color:#2ed573;"></i>
+                <div class="number" id="successStat">0</div>
+                <div class="label">Berhasil</div>
+            </div>
+            <div class="stat-card">
+                <i class="fas fa-times-circle" style="color:#ff4757;"></i>
+                <div class="number" id="failedStat">0</div>
+                <div class="label">Gagal</div>
+            </div>
+        </div>
+
+        <div class="log-area" id="logArea">
+            <div class="log-line"><i class="fas fa-info-circle info"></i> <span class="info">System ready. Pilih tab dan jalankan.</span></div>
+        </div>
+
+        <div class="footer">
+            <i class="fas fa-code"></i> Developer <strong>FAISDOBLENG</strong> &nbsp;·&nbsp; <i class="fas fa-shield-alt"></i> All icons official
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
